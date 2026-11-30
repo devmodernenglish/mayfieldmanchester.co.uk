@@ -169,9 +169,9 @@
 
     <!-- HERO  [figma 465:7922] -->
     <header class="rhero phero">
-      <video class="rhero__bg" autoplay muted loop playsinline preload="metadata" poster="assets/videos/republic-header-poster.jpg"
+      <!-- Poster is the original hero still. -->
+      <video class="rhero__bg" autoplay muted loop playsinline preload="metadata" poster="assets/republic/hero.jpg"
         aria-label="The Republic at Mayfield">
-        <source src="assets/videos/republic-header.webm" type="video/webm">
         <source src="assets/videos/republic-header.mp4" type="video/mp4">
       </video>
       <div class="initial-nav">
@@ -202,6 +202,15 @@
       <a class="btn btn--brochure" href="#brochure" hidden><span>Download the brochure</span><span class="btn__dl"
           aria-hidden="true"><span class="btn__dl-track"><span class="btn__arrow"></span><span
               class="btn__arrow"></span></span></span></a>
+    </section>
+
+    <!-- [#46] Full-width film; plays only while on screen (motion.js §13d) -->
+    <section class="rfilm" aria-label="The Republic at Mayfield, film">
+      <video class="rfilm__video" muted loop playsinline preload="none" poster="assets/videos/republic-feature-poster.jpg"
+        data-inview aria-label="Aerial view down the Republic building to Mayfield Park">
+        <source src="assets/videos/republic-feature.webm" type="video/webm">
+        <source src="assets/videos/republic-feature.mp4" type="video/mp4">
+      </video>
     </section>
 
     <!-- TITLE BLOCK (over feature image)  [465:7877] -->

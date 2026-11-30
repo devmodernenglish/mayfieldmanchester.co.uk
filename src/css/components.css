@@ -1683,6 +1683,10 @@ html:has(.plan[open]) { overflow: hidden; }
 }
 
 /* Mobile [figma 465:11828]: 10px gutter as a border so the img keeps inset:0 cover sizing */
+/* [#46] Full-width film between the intro and "The future of work" */
+.rfilm { background: var(--c-ink); }
+.rfilm__video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
 .rtitle-sec--image {
   position: relative;
   isolation: isolate;
