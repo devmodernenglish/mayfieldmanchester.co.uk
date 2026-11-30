@@ -1698,7 +1698,7 @@ html:has(.plan[open]) { overflow: hidden; }
 .rtitle-sec__bg { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; }
 .rtitle-sec--image::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(0 0 0 / 0.12); }
 @media (min-width: 1024px) {
-  .rtitle-sec--image { min-height: 640px; padding-inline: var(--gutter); border-width: 0; }
+  .rtitle-sec--image { min-height: 768px; padding-inline: var(--gutter); border-width: 0; }
 }
 
 /* [figma 465:7892] Left-aligned 600px block, not centred */

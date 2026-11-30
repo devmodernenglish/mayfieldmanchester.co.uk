@@ -983,6 +983,15 @@
     });
   }
 
+  /* ---- 13d. Inline films play only while on screen (#46) ---- */
+  if (!reduced) {
+    const films = document.querySelectorAll("video[data-inview]");
+    const io = new IntersectionObserver((es) => es.forEach(({ target: v, isIntersecting }) => {
+      if (isIntersecting) v.play().catch(() => {}); else v.pause();
+    }), { threshold: 0.25 });
+    films.forEach((v) => io.observe(v));
+  }
+
   /* ---- 13b. In-page links glide (ROM-23) ---- */
   // Per link, not html { scroll-behavior }, so the scroll-driven sections keep instant scrolling.
   for (const a of document.querySelectorAll('a[href^="#"]')) {
