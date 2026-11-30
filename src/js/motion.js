@@ -969,6 +969,20 @@
     rollLabel(btn);
   }
 
+  /* ---- 13c. Park video: swap the poster for YouTube on click (ROM-24) ---- */
+  for (const box of document.querySelectorAll("[data-yt]")) {
+    box.querySelector(".pvideo__play").addEventListener("click", (e) => {
+      e.preventDefault();
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.yt}?autoplay=1&rel=0`;
+      f.title = "From Chelsea Flower Show to Mayfield Park, a garden reimagined";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+      f.focus();
+    });
+  }
+
   /* ---- 13b. In-page links glide (ROM-23) ---- */
   // Per link, not html { scroll-behavior }, so the scroll-driven sections keep instant scrolling.
   for (const a of document.querySelectorAll('a[href^="#"]')) {

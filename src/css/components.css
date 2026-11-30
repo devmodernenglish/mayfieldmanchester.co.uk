@@ -1224,6 +1224,23 @@ select.field__control { cursor: pointer; }
   .press { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 60px var(--s-9); }
 }
 
+/* ---- 23b. Park video (ROM-24) ---- */
+.pvideo { display: flex; flex-direction: column; align-items: center; gap: var(--s-9); padding: var(--s-11) var(--gutter); background: var(--c-paper); color: var(--c-ink); text-align: center; }
+.pvideo__title { max-width: 22ch; }
+.pvideo__frame { position: relative; width: min(100%, 1200px); aspect-ratio: 16 / 9; background: var(--c-ink); }
+.pvideo__frame img, .pvideo__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.pvideo__play { position: absolute; inset: 0; display: grid; place-items: center; }
+.pvideo__play::before {
+  content: ""; width: clamp(64px, 9vw, 104px); aspect-ratio: 1; border-radius: 50%;
+  background: var(--c-paper);
+  transition: transform var(--dur-roll) var(--ease-roll);
+}
+.pvideo__play::after {
+  content: ""; position: absolute; width: clamp(20px, 2.8vw, 32px); aspect-ratio: 0.87; margin-inline-start: 0.25em;
+  background: var(--c-ink); clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.pvideo__play:hover::before, .pvideo__play:focus-visible::before { transform: scale(1.08); }
+
 /* ---- 24. Park info + FAQ [figma 465:7935 / 261:10184] ---- */
 .parkinfo {
   display: flex;
