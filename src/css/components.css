@@ -1689,7 +1689,7 @@ html:has(.plan[open]) { overflow: hidden; }
   overflow: hidden;
   display: grid;
   align-content: center;
-  min-height: 624px;
+  min-height: 520px;
   padding-inline: var(--s-3);        /* title sits ~20px in: 10 border + 10 padding */
   border: 10px solid var(--c-paper);
   border-block-end-width: 0;
