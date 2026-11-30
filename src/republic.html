@@ -204,10 +204,12 @@
               class="btn__arrow"></span></span></span></a>
     </section>
 
-    <!-- TITLE BLOCK (over feature image)  [465:7877] -->
+    <!-- TITLE BLOCK (over video)  [465:7877]; the previous header clip, plays only on screen (motion.js §13d) -->
     <section class="rtitle-sec rtitle-sec--image">
-      <img class="rtitle-sec__bg" src="assets/republic/republic-inset-image-2.jpg" alt="" loading="lazy"
-        decoding="async">
+      <video class="rtitle-sec__bg" muted loop playsinline preload="none" poster="assets/republic/hero.jpg"
+        data-inview aria-hidden="true">
+        <source src="assets/videos/republic-future.mp4" type="video/mp4">
+      </video>
       <h2 class="rtitle rtitle--long"><span>The future of work</span>
         <span>is about to go</span>
         <span>somewhere <em>new</em></span>
