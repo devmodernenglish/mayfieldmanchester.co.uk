@@ -1257,6 +1257,7 @@ select.field__control { cursor: pointer; }
 [data-page="park"] .intro,
 [data-page="park"] .gallery,
 [data-page="park"] .power--plain,
+[data-page="park"] .pvideo,
 [data-page="park"] .press { background: transparent; }
 
 /* Drop-well must fade to the page colour, not paper */
@@ -1273,6 +1274,7 @@ select.field__control { cursor: pointer; }
 [data-mode="night"][data-page="park"] .intro,
 [data-mode="night"][data-page="park"] .gallery,
 [data-mode="night"][data-page="park"] .power--plain,
+[data-mode="night"][data-page="park"] .pvideo,
 [data-mode="night"][data-page="park"] .press {
   --c-paper: #ffffff;
   --c-ink:   #000000;
