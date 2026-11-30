@@ -169,9 +169,9 @@
 
     <!-- HERO  [figma 465:7922] -->
     <header class="rhero phero">
-      <!-- Poster is the original hero still. -->
-      <video class="rhero__bg" autoplay muted loop playsinline preload="metadata" poster="assets/republic/hero.jpg"
+      <video class="rhero__bg" autoplay muted loop playsinline preload="metadata" poster="assets/videos/republic-header-poster.jpg"
         aria-label="The Republic at Mayfield">
+        <source src="assets/videos/republic-header.webm" type="video/webm">
         <source src="assets/videos/republic-header.mp4" type="video/mp4">
       </video>
       <div class="initial-nav">
@@ -204,19 +204,12 @@
               class="btn__arrow"></span></span></span></a>
     </section>
 
-    <!-- [#46] Full-width film; plays only while on screen (motion.js §13d) -->
-    <section class="rfilm" aria-label="The Republic at Mayfield, film">
-      <video class="rfilm__video" muted loop playsinline preload="none" poster="assets/videos/republic-feature-poster.jpg"
-        data-inview aria-label="Aerial view down the Republic building to Mayfield Park">
-        <source src="assets/videos/republic-feature.webm" type="video/webm">
-        <source src="assets/videos/republic-feature.mp4" type="video/mp4">
-      </video>
-    </section>
-
-    <!-- TITLE BLOCK (over feature image)  [465:7877] -->
+    <!-- TITLE BLOCK (over video)  [465:7877]; the previous header clip, plays only on screen (motion.js §13d) -->
     <section class="rtitle-sec rtitle-sec--image">
-      <img class="rtitle-sec__bg" src="assets/republic/republic-inset-image-2.jpg" alt="" loading="lazy"
-        decoding="async">
+      <video class="rtitle-sec__bg" muted loop playsinline preload="none" poster="assets/republic/hero.jpg"
+        data-inview aria-hidden="true">
+        <source src="assets/videos/republic-future.mp4" type="video/mp4">
+      </video>
       <h2 class="rtitle rtitle--long"><span>The future of work</span>
         <span>is about to go</span>
         <span>somewhere <em>new</em></span>
